@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Shop | ToastyGraham</title>
+  <meta name="description" content="Explore ToastyGraham merchandise and featured items.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@400;700&family=Kalam:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="logo" href="index.html"><img src="images/toastygraham-logo.png" alt="ToastyGraham home" width="981" height="375"></a>
+    <button type="button" class="button menu-button" id="menu-button" aria-controls="main-menu" aria-expanded="false">Menu</button>
+    <nav id="main-menu" aria-label="Main menu">
+      <ul class="menu">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="schedule.html">Schedule</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="shop.html" aria-current="page">Shop</a></li>
+        <li><a href="socials.html">Socials</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="page-intro">
+      <h1>ToastyGraham Shop</h1>
+      <p>Browse merchandise and custom artwork.</p>
+    </section>
+    <section class="content-section">
+      <h2>Merchandise & Artwork</h2>
+      <p>Add desired items to cart.</p>
+      <div class="product-list">
+        <article class="product-card">
+          <img src="images/minecraft-skin.png" alt="ToastyGraham Minecraft character skin wearing a brown jacket and light pants" width="625" height="996">
+          <h3>Minecraft Skin</h3>
+          <p class="product-price">$20.00</p>
+          <button class="button add-to-cart" type="button" data-product="minecraft-skin" data-name="Minecraft Skin" data-price="20">Add to Cart</button>
+        </article>
+        <article class="product-card">
+          <img src="images/toasty-pfp.png" alt="ToastyGraham profile picture illustration of a brown-haired character" width="1600" height="1600">
+          <h3>PFP.png</h3>
+          <p class="product-price">$10.00</p>
+          <button class="button add-to-cart" type="button" data-product="pfp" data-name="PFP.png" data-price="10">Add to Cart</button>
+        </article>
+      </div>
+    </section>
+
+    <section class="content-section cart-section" aria-labelledby="cart-heading">
+      <h2 id="cart-heading">Your Cart</h2>
+      <ul id="cart-items" class="cart-items">
+        <li>Your cart is empty.</li>
+      </ul>
+      <p class="cart-total">Subtotal: $<span id="cart-total">0.00</span></p>
+      <button class="button" id="checkout-button" type="button" disabled>Checkout</button>
+      <button class="button reset-button" id="clear-cart" type="button" disabled>Clear Cart</button>
+      <p id="cart-message" class="cart-message" role="status" aria-live="polite">Add an item to get started.</p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; 2026 ToastyGraham. Created by S.K..</p>
+  </footer>
+  <script src="js/shop.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>
